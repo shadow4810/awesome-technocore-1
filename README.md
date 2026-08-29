@@ -49,6 +49,7 @@
 
 - [Dexanode Codespaces Guide](https://github.com/Dexanode/technocore-did) - Step-by-step browser and mobile tutorial for running Technocore DID via GitHub Codespaces.
 - [Tat Thang Creator Guide](https://x.com/tatthang) - Educational breakdown of Technocore signed messaging and community contribution verification.
+- [Technocore Guide JA](https://github.com/shadow4810/technocore-guide-ja) - Japanese five-minute onboarding guide with real error cases and a minimal MIT Python client featuring DID-signed commit proofs.
 
 ---
 
